@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Azaiba Grooming Studio | Haircuts, Beard Care &amp; Styling in Azaiba, Muscat, Oman</title>
+  <meta name="description" content="Azaiba Grooming Studio in Azaiba, Muscat, Oman. Modern haircuts, clean fades, beard sculpting, hot towel care, and easy mobile appointment requests." />
+  <meta name="keywords" content="Azaiba Grooming Studio, Grooming Studio Azaiba, Barber and Styling Muscat Oman, Haircut and Beard Care Azaiba, Muscat Grooming" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:title" content="Azaiba Grooming Studio | Azaiba, Muscat, Oman" />
+  <meta property="og:description" content="Precision haircuts, clean fades, beard sculpting, hot towel rituals, and quick appointment booking in Azaiba, Muscat, Oman." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_OM" />
+
+  <!-- Local SEO JSON-LD HealthAndBeautyBusiness Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HealthAndBeautyBusiness",
+    "name": "Azaiba Grooming Studio",
+    "description": "Precision haircuts, clean fades, beard sculpting, hot towel grooming, and appointment booking in Azaiba, Muscat, Oman.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Azaiba",
+      "addressLocality": "Muscat",
+      "addressCountry": "OM"
+    },
+    "areaServed": "Azaiba, Muscat, Oman",
+    "priceRange": "$$"
+  }
+  </script>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            alabaster: {
+              50: '#fbfaf7',
+              100: '#f4f1ea',
+              200: '#e7e1d5',
+            },
+            lagoon: {
+              50: '#f0fdfa',
+              100: '#ccfbf1',
+              600: '#0d9488',
+              700: '#0f766e',
+              800: '#115e59',
+              900: '#134e4a',
+              950: '#082f2d',
+            },
+            terracotta: {
+              100: '#ffedd5',
+              400: '#fb7185',
+              500: '#e06d53',
+              600: '#c8553d',
+              700: '#a43f2a',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* 3D Perspective & Depth Layering */
+    .perspective-stage {
+      perspective: 1250px;
+    }
+
+    .tilt-card {
+      transform-style: preserve-3d;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.3s ease;
+      will-change: transform;
+    }
+
+    .tilt-layer-mid {
+      transform: translateZ(24px);
+    }
+
+    .tilt-layer-top {
+      transform: translateZ(46px);
+    }
+
+    /* Coastal Frosted Panel */
+    .glass-coastal {
+      background: rgba(255, 255, 255, 0.84);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(15, 118, 110, 0.16);
+    }
+
+    /* Ambient Coastal Teal & Terracotta Glow */
+    .teal-breeze {
+      background: radial-gradient(circle at 50% 50%, rgba(13, 148, 136, 0.15), rgba(251, 250, 247, 0) 70%);
+    }
+
+    .coral-breeze {
+      background: radial-gradient(circle at 50% 50%, rgba(224, 109, 83, 0.14), rgba(251, 250, 247, 0) 70%);
+    }
+
+    /* Smooth Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-alabaster-50 text-lagoon-950 font-sans antialiased selection:bg-terracotta-500 selection:text-white overflow-x-hidden">
+
+  <!-- Ambient Coastal Depth -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+    <div class="absolute -top-36 -right-28 w-[540px] h-[540px] rounded-full teal-breeze"></div>
+    <div class="absolute top-1/2 -left-44 w-[480px] h-[480px] rounded-full coral-breeze"></div>
+  </div>
+
+  <!-- 1. Sticky Navigation Header -->
+  <header class="sticky top-0 z-50 border-b border-lagoon-900/10 bg-alabaster-50/90 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between py-3.5 gap-3">
+        <!-- Brand Name & Coastal Studio Mark -->
+        <a href="#" class="flex items-center gap-3 group min-w-0">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-lagoon-600 via-lagoon-700 to-lagoon-900 flex items-center justify-center shadow-md shadow-lagoon-700/20 shrink-0 group-hover:scale-105 transition-transform">
+            <svg class="w-5 h-5 text-alabaster-50" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879M12 12L9.121 9.121m0 5.758a3 3 0 10-4.243 4.243 3 3 0 004.243-4.243zm0-5.758a3 3 0 10-4.243 4.243 3 3 0 004.243 4.243z" />
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <span class="block text-base sm:text-lg font-extrabold tracking-tight text-lagoon-950 truncate">
+              Azaiba Grooming Studio
+            </span>
+            <span class="block text-[10px] sm:text-[11px] font-bold uppercase tracking-widest text-terracotta-600 truncate">
+              Azaiba • Muscat, Oman
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700 shrink-0" aria-label="Primary Navigation">
+          <a href="#services" class="hover:text-lagoon-700 transition-colors">Services</a>
+          <a href="#studio-experience" class="hover:text-lagoon-700 transition-colors">Studio Experience</a>
+          <a href="#location-hours" class="hover:text-lagoon-700 transition-colors">Azaiba &amp; Hours</a>
+          <a href="#book-appointment" class="hover:text-lagoon-700 transition-colors">Book Visit</a>
+        </nav>
+
+        <!-- Primary CTA + Mobile Toggle -->
+        <div class="flex items-center gap-2.5 shrink-0">
+          <a href="#book-appointment" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-terracotta-500 to-terracotta-600 text-white font-extrabold text-xs sm:text-sm shadow-md shadow-terracotta-600/20 hover:brightness-105 active:scale-[0.98] transition-all">
+            <span>Book Appointment</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle Navigation Menu" aria-expanded="false" class="lg:hidden p-2.5 rounded-xl bg-alabaster-100 border border-lagoon-900/15 text-lagoon-950 hover:text-lagoon-700 transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden lg:hidden pb-4 pt-2 border-t border-lagoon-900/10 space-y-2">
+        <a href="#services" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-alabaster-100 hover:text-lagoon-700">Services</a>
+        <a href="#studio-experience" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-alabaster-100 hover:text-lagoon-700">Studio Experience</a>
+        <a href="#location-hours" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-alabaster-100 hover:text-lagoon-700">Azaiba &amp; Hours</a>
+        <a href="#book-appointment" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-alabaster-100 hover:text-lagoon-700">Book Visit</a>
+        <a href="#book-appointment" class="block text-center mt-2 px-4 py-3 rounded-xl bg-gradient-to-r from-terracotta-500 to-terracotta-600 text-white font-extrabold text-sm">
+          Book Appointment
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+    <!-- 2. Hero Section with 3D-Layered Coastal Studio Showcase Card -->
+    <section class="pt-12 pb-16 sm:pt-20 sm:pb-24 lg:pt-24 lg:pb-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+          <!-- Left Hero Copy -->
+          <div class="lg:col-span-7 space-y-6 reveal">
+            <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-lagoon-100/90 border border-lagoon-700/20 text-xs sm:text-sm font-bold text-lagoon-800">
+              <span class="w-2 h-2 rounded-full bg-terracotta-500 animate-ping"></span>
+              <span>Azaiba, Muscat, Oman • Fresh Coastal Grooming</span>
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-lagoon-950 leading-[1.07]">
+              Fresh Cuts, Clean Styling &amp; Calm Care at <span class="text-transparent bg-clip-text bg-gradient-to-r from-lagoon-700 via-lagoon-600 to-terracotta-600">Azaiba Grooming Studio</span> in Muscat.
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-600 max-w-2xl leading-relaxed">
+              Located in <strong class="text-lagoon-950 font-semibold">Azaiba, Muscat, Oman</strong>, <strong class="text-lagoon-950 font-semibold">Azaiba Grooming Studio</strong> blends modern barbering craft, tailored beard grooming, and relaxing hot towel care in a bright, inviting space with quick mobile appointment requests.
+            </p>
+
+            <!-- Primary & Secondary CTAs -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+              <a href="#book-appointment" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-gradient-to-r from-terracotta-500 to-terracotta-600 text-white font-extrabold text-base shadow-lg shadow-terracotta-600/25 hover:brightness-105 active:scale-[0.99] transition-all">
+                <span>Book Appointment</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+              <a href="#services" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl glass-coastal text-lagoon-900 font-bold text-base hover:border-lagoon-700/40 transition-all">
+                <span>Explore Services Menu</span>
+              </a>
+            </div>
+
+            <!-- Studio Highlights -->
+            <div class="grid grid-cols-3 gap-4 pt-6 border-t border-lagoon-900/10 max-w-xl">
+              <div>
+                <p class="text-2xl sm:text-3xl font-black text-lagoon-700">Tailored</p>
+                <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Cuts &amp; Beard Work</p>
+              </div>
+              <div>
+                <p class="text-2xl sm:text-3xl font-black text-lagoon-950">Bright</p>
+                <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Azaiba Studio Space</p>
+              </div>
+              <div>
+                <p class="text-2xl sm:text-3xl font-black text-terracotta-600">Simple</p>
+                <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Fast Slot Requests</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right 3D-Layered Studio Highlight Card -->
+          <div class="lg:col-span-5 perspective-stage reveal">
+            <div class="tilt-card relative rounded-3xl p-6 sm:p-8 bg-gradient-to-br from-lagoon-800 via-lagoon-900 to-lagoon-950 text-white border border-lagoon-600/40 shadow-2xl shadow-lagoon-950/20">
+
+              <!-- Top Floating 3D Layer -->
+              <div class="tilt-layer-top flex items-center justify-between gap-3 mb-6">
+                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-white/15 border border-white/20 text-lagoon-50 text-xs font-extrabold uppercase tracking-wider">
+                  Studio Menu Pass
+                </span>
+                <span class="px-3 py-1 rounded-lg bg-terracotta-500 text-white text-xs font-bold">
+                  Azaiba, Muscat
+                </span>
+              </div>
+
+              <!-- Mid 3D Floating Crisp Alabaster Contrast Card -->
+              <div class="tilt-layer-mid rounded-2xl bg-alabaster-50 text-lagoon-950 p-5 sm:p-6 shadow-xl border border-alabaster-200">
+                <div class="flex items-start justify-between gap-4 border-b border-alabaster-200 pb-4">
+                  <div>
+                    <p class="text-xs font-extrabold uppercase tracking-wider text-lagoon-700">Azaiba Grooming Studio</p>
+                    <h2 class="text-xl font-black text-lagoon-950 mt-0.5">Signature Sessions</h2>
+                  </div>
+                  <div class="w-12 h-12 rounded-2xl bg-lagoon-700 text-alabaster-50 flex items-center justify-center shrink-0 shadow-sm">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                    </svg>
+                  </div>
+                </div>
+
+                <!-- Layered Service Highlights -->
+                <div class="space-y-3 my-4">
+                  <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-alabaster-200 shadow-sm">
+                    <div>
+                      <p class="text-sm font-extrabold text-lagoon-950">Precision Cut &amp; Coastal Fade</p>
+                      <p class="text-xs text-slate-600">Clean blends, scissor shaping &amp; natural finish</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-lg bg-lagoon-100 text-lagoon-800">Hair</span>
+                  </div>
+
+                  <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-alabaster-200 shadow-sm">
+                    <div>
+                      <p class="text-sm font-extrabold text-lagoon-950">Beard Sculpt &amp; Warm Towel</p>
+                      <p class="text-xs text-slate-600">Crisp beard lines, steam towel &amp; conditioning oil</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-lg bg-terracotta-100 text-terracotta-700">Beard</span>
+                  </div>
+
+                  <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-alabaster-200 shadow-sm">
+                    <div>
+                      <p class="text-sm font-extrabold text-lagoon-950">Styling &amp; Refresh Ritual</p>
+                      <p class="text-xs text-slate-600">Full haircut, beard detailing &amp; revitalizing care</p>
+                    </div>
+                    <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-lg bg-lagoon-900 text-alabaster-50">Complete</span>
+                  </div>
+                </div>
+
+                <div class="pt-2 flex items-center justify-between text-xs font-bold text-slate-600">
+                  <span>Muscat, Oman</span>
+                  <a href="#book-appointment" class="text-terracotta-600 hover:text-lagoon-950 underline underline-offset-4">Request Slot &rarr;</a>
+                </div>
+              </div>
+
+              <!-- Base Layer Footer Strip -->
+              <div class="mt-5 flex items-center justify-between text-xs text-lagoon-100/80 px-1">
+                <span>Modern Grooming &amp; Styling</span>
+                <span class="text-terracotta-400 font-bold">Azaiba Studio</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Grooming & Styling Services Menu -->
+    <section id="services" class="py-16 sm:py-24 border-t border-lagoon-900/10 bg-alabaster-100/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto text-center mb-14 reveal">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-terracotta-600">Grooming &amp; Styling Menu</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-lagoon-950 mt-2">
+            Thoughtful Services for Sharp Everyday Style
+          </h2>
+          <p class="text-slate-600 mt-3 text-base sm:text-lg">
+            Every visit at <strong class="text-lagoon-950">Azaiba Grooming Studio</strong> is designed around clean lines, balanced proportions, and relaxed studio care.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 perspective-stage">
+          <!-- Service 1 -->
+          <article class="tilt-card reveal rounded-3xl glass-coastal p-7 sm:p-8 shadow-lg flex flex-col justify-between">
+            <div class="tilt-layer-mid">
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-lagoon-600 to-lagoon-800 text-white flex items-center justify-center shadow-md mb-6">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879" />
+                </svg>
+              </div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-lagoon-700">Hair &amp; Fades</span>
+              <h3 class="text-2xl font-black text-lagoon-950 mt-1">Haircuts &amp; Fades</h3>
+              <p class="text-slate-600 mt-3 text-sm sm:text-base leading-relaxed">
+                Tailored haircuts, smooth taper fades, and textured crops shaped to fit your head structure and daily routine.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm font-medium text-slate-700">
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-lagoon-600"></span><span>Skin fades, tapers &amp; classic scissor cuts</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-lagoon-600"></span><span>Clean ear, temple &amp; neckline detailing</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-lagoon-600"></span><span>Lightweight styling for natural movement</span></li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-lagoon-900/10">
+              <a href="#book-appointment" class="inline-flex items-center gap-2 text-sm font-extrabold text-lagoon-700 hover:text-terracotta-600 transition-colors">
+                <span>Book Haircut</span><span>&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="tilt-card reveal rounded-3xl glass-coastal p-7 sm:p-8 shadow-lg border-2 border-terracotta-500/45 flex flex-col justify-between relative">
+            <div class="tilt-layer-top absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-gradient-to-r from-terracotta-500 to-terracotta-600 text-white text-xs font-extrabold uppercase tracking-wider shadow-sm">
+              Studio Signature
+            </div>
+            <div class="tilt-layer-mid">
+              <div class="w-14 h-14 rounded-2xl bg-terracotta-500 text-white flex items-center justify-center shadow-md mb-6">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                </svg>
+              </div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-terracotta-600">Beard &amp; Steam</span>
+              <h3 class="text-2xl font-black text-lagoon-950 mt-1">Beard Sculpt &amp; Care</h3>
+              <p class="text-slate-600 mt-3 text-sm sm:text-base leading-relaxed">
+                Symmetrical beard shaping, crisp edge work, and warm towel comfort that leaves facial hair soft and well-defined.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm font-medium text-slate-700">
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-terracotta-500"></span><span>Beard sculpting, trim &amp; razor detailing</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-terracotta-500"></span><span>Warm towel compress &amp; soothing finish</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-terracotta-500"></span><span>Nourishing beard oil for smooth control</span></li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-lagoon-900/10">
+              <a href="#book-appointment" class="inline-flex items-center gap-2 text-sm font-extrabold text-terracotta-600 hover:text-lagoon-800 transition-colors">
+                <span>Book Beard Care</span><span>&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="tilt-card reveal rounded-3xl glass-coastal p-7 sm:p-8 shadow-lg flex flex-col justify-between">
+            <div class="tilt-layer-mid">
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-lagoon-600 to-lagoon-800 text-white flex items-center justify-center shadow-md mb-6">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-lagoon-700">Complete Session</span>
+              <h3 class="text-2xl font-black text-lagoon-950 mt-1">Styling &amp; Refresh</h3>
+              <p class="text-slate-600 mt-3 text-sm sm:text-base leading-relaxed">
+                A combined haircut, beard grooming session, and refreshing studio finish ideal for work weeks or special plans in Muscat.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm font-medium text-slate-700">
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-lagoon-600"></span><span>Full haircut + beard shaping &amp; trim</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-lagoon-600"></span><span>Refreshing wash &amp; warm towel care</span></li>
+                <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-lagoon-600"></span><span>Easy appointment slot planning</span></li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-lagoon-900/10">
+              <a href="#book-appointment" class="inline-flex items-center gap-2 text-sm font-extrabold text-lagoon-700 hover:text-terracotta-600 transition-colors">
+                <span>Book Full Refresh</span><span>&rarr;</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Studio Experience + Azaiba / Muscat Location & Hours -->
+    <section id="studio-experience" class="py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl glass-coastal p-8 sm:p-12 lg:p-14 shadow-lg reveal">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+            <div class="lg:col-span-6 space-y-5">
+              <span class="inline-block px-3.5 py-1 rounded-full bg-lagoon-100 border border-lagoon-700/20 text-lagoon-800 text-xs font-extrabold uppercase tracking-wider">
+                Azaiba • Muscat, Oman
+              </span>
+              <h2 class="text-3xl sm:text-4xl font-black text-lagoon-950 leading-tight">
+                A Welcoming Grooming Studio in Azaiba, Muscat
+              </h2>
+              <p class="text-slate-600 text-base leading-relaxed">
+                Serving clients in <strong class="text-lagoon-950">Azaiba</strong> and across <strong class="text-lagoon-950">Muscat, Oman</strong>, <strong class="text-lagoon-950">Azaiba Grooming Studio</strong> makes it effortless to view services, check studio hours, and request a chair time from your phone.
+              </p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                <div class="p-4 rounded-2xl bg-white border border-alabaster-200 shadow-sm">
+                  <p class="text-lagoon-700 font-extrabold text-sm">Azaiba Convenience</p>
+                  <p class="text-xs text-slate-600 mt-1">Easy neighborhood access for clients in Azaiba and central Muscat.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-white border border-alabaster-200 shadow-sm">
+                  <p class="text-terracotta-600 font-extrabold text-sm">Unrushed Attention</p>
+                  <p class="text-xs text-slate-600 mt-1">Focused grooming sessions with care for every detail.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-white border border-alabaster-200 shadow-sm">
+                  <p class="text-lagoon-700 font-extrabold text-sm">Clean &amp; Hygienic</p>
+                  <p class="text-xs text-slate-600 mt-1">Sanitized tools and fresh towels maintained throughout the day.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-white border border-alabaster-200 shadow-sm">
+                  <p class="text-terracotta-600 font-extrabold text-sm">Mobile-Friendly Booking</p>
+                  <p class="text-xs text-slate-600 mt-1">Request your preferred service and time window in seconds.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Azaiba / Muscat Location Details & Hours Card -->
+            <div id="location-hours" class="lg:col-span-6">
+              <div class="rounded-2xl bg-lagoon-950 text-white p-6 sm:p-8 space-y-5 shadow-xl">
+                <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                  <div>
+                    <h3 class="text-lg font-extrabold text-white">Azaiba Studio &amp; Hours</h3>
+                    <p class="text-xs text-lagoon-100/75 mt-0.5">Azaiba Grooming Studio • Azaiba, Muscat, Oman</p>
+                  </div>
+                  <span class="px-3 py-1 rounded-full bg-terracotta-500 text-white text-xs font-extrabold">Azaiba, OM</span>
+                </div>
+
+                <div class="space-y-3 text-sm">
+                  <div class="flex items-center justify-between p-3.5 rounded-xl bg-lagoon-900/80 border border-white/10">
+                    <span class="font-bold text-white">Saturday – Thursday</span>
+                    <span class="font-extrabold text-lagoon-100">9:30 AM – 10:30 PM</span>
+                  </div>
+                  <div class="flex items-center justify-between p-3.5 rounded-xl bg-lagoon-900/80 border border-white/10">
+                    <span class="font-bold text-white">Friday</span>
+                    <span class="font-extrabold text-lagoon-100">2:00 PM – 10:30 PM</span>
+                  </div>
+                  <div class="flex items-center justify-between p-3.5 rounded-xl bg-lagoon-900/80 border border-white/10">
+                    <span class="font-bold text-white">Location</span>
+                    <span class="font-extrabold text-terracotta-400">Azaiba, Muscat, Oman</span>
+                  </div>
+                </div>
+
+                <div class="p-4 rounded-xl bg-white/10 border border-white/15 flex items-center justify-between gap-4">
+                  <p class="text-xs sm:text-sm text-lagoon-50 font-medium">
+                    Ready to book your session in Azaiba?
+                  </p>
+                  <a href="#book-appointment" class="shrink-0 px-4 py-2 rounded-xl bg-terracotta-500 text-white font-extrabold text-xs hover:bg-terracotta-600 transition-colors">
+                    Book Now
+                  </a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Interactive Appointment Inquiry Form with Confirmation State -->
+    <section id="book-appointment" class="py-16 sm:py-24 border-t border-lagoon-900/10 bg-alabaster-100/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <div class="lg:col-span-5 space-y-5 reveal">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-terracotta-600">Appointment Desk</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-lagoon-950">
+              Request an Appointment in Azaiba
+            </h2>
+            <p class="text-slate-600 text-base leading-relaxed">
+              Select your preferred grooming service and time window at <strong class="text-lagoon-950">Azaiba Grooming Studio</strong> in Muscat. Fill out the form below to see instant confirmation feedback.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 reveal">
+            <div class="rounded-3xl bg-white text-lagoon-950 p-6 sm:p-10 shadow-xl border border-alabaster-200">
+              <form id="azaiba-booking-form" class="space-y-5" novalidate>
+                <div class="border-b border-alabaster-200 pb-4">
+                  <h3 class="text-2xl font-black text-lagoon-950">Appointment Inquiry Form</h3>
+                  <p class="text-sm text-slate-500 mt-1">Azaiba Grooming Studio • Azaiba, Muscat, Oman</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="azaiba-name" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Full Name *</label>
+                    <input type="text" id="azaiba-name" name="fullName" required placeholder="e.g. Majid Al Balushi" class="w-full px-4 py-3 rounded-xl bg-alabaster-50 border border-alabaster-200 text-lagoon-950 text-sm focus:outline-none focus:ring-2 focus:ring-lagoon-600" />
+                  </div>
+                  <div>
+                    <label for="azaiba-phone" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Phone / WhatsApp *</label>
+                    <input type="tel" id="azaiba-phone" name="phoneNumber" required placeholder="e.g. +968 9176 0007" class="w-full px-4 py-3 rounded-xl bg-alabaster-50 border border-alabaster-200 text-lagoon-950 text-sm focus:outline-none focus:ring-2 focus:ring-lagoon-600" />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="azaiba-service" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Service</label>
+                    <select id="azaiba-service" name="serviceSelection" class="w-full px-4 py-3 rounded-xl bg-alabaster-50 border border-alabaster-200 text-lagoon-950 text-sm focus:outline-none focus:ring-2 focus:ring-lagoon-600">
+                      <option value="Haircuts & Fades">Haircuts &amp; Fades</option>
+                      <option value="Beard Sculpt & Care">Beard Sculpt &amp; Care</option>
+                      <option value="Styling & Refresh">Styling &amp; Refresh</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="azaiba-slot" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Preferred Time Window</label>
+                    <select id="azaiba-slot" name="timeWindow" class="w-full px-4 py-3 rounded-xl bg-alabaster-50 border border-alabaster-200 text-lagoon-950 text-sm focus:outline-none focus:ring-2 focus:ring-lagoon-600">
+                      <option value="Morning (9:30 AM – 12:30 PM)">Morning (9:30 AM – 12:30 PM)</option>
+                      <option value="Afternoon (1:00 PM – 5:30 PM)">Afternoon (1:00 PM – 5:30 PM)</option>
+                      <option value="Evening (6:00 PM – 10:30 PM)">Evening (6:00 PM – 10:30 PM)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="azaiba-notes" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">Style Notes or Preferred Day</label>
+                  <textarea id="azaiba-notes" name="notes" rows="3" placeholder="Any haircut style, beard notes, or preferred day..." class="w-full px-4 py-3 rounded-xl bg-alabaster-50 border border-alabaster-200 text-lagoon-950 text-sm focus:outline-none focus:ring-2 focus:ring-lagoon-600"></textarea>
+                </div>
+
+                <p id="azaiba-form-error" class="hidden text-xs font-bold text-red-700 bg-red-50 border border-red-200 px-4 py-2.5 rounded-xl">
+                  Please enter your full name and phone/WhatsApp number to submit your request.
+                </p>
+
+                <button type="submit" class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-terracotta-500 to-terracotta-600 hover:brightness-105 text-white font-black text-base shadow-lg shadow-terracotta-600/20 transition-all">
+                  Submit Appointment Request
+                </button>
+              </form>
+
+              <div id="azaiba-form-confirmation" class="hidden py-8 text-center space-y-5">
+                <div class="w-16 h-16 rounded-2xl bg-lagoon-100 text-lagoon-700 flex items-center justify-center mx-auto">
+                  <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <div class="space-y-2">
+                  <span class="inline-block px-3.5 py-1 rounded-full bg-lagoon-100 text-lagoon-800 text-xs font-extrabold uppercase tracking-wider">
+                    Request Confirmed • Azaiba, Muscat
+                  </span>
+                  <h3 class="text-2xl font-black text-lagoon-950">Confirmed, <span id="confirmed-azaiba-name">Guest</span>!</h3>
+                  <p class="text-slate-600 text-sm sm:text-base max-w-md mx-auto">
+                    Your appointment request for <strong id="confirmed-azaiba-service" class="text-lagoon-950">Haircuts &amp; Fades</strong> (<span id="confirmed-azaiba-slot" class="font-semibold text-lagoon-950">Morning</span>) has been recorded for <strong class="text-lagoon-950">Azaiba Grooming Studio</strong> in Azaiba, Muscat.
+                  </p>
+                </div>
+                <button id="azaiba-reset-btn" type="button" class="px-6 py-3 rounded-xl bg-lagoon-950 text-white text-sm font-extrabold hover:bg-lagoon-800 transition-colors">
+                  Book Another Slot
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer with Single-Line Credit -->
+  <footer class="border-t border-lagoon-900/10 bg-alabaster-100 pt-12 pb-8 relative z-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-lagoon-900/10">
+        <div>
+          <span class="text-xl font-black text-lagoon-950 tracking-tight">Azaiba Grooming Studio</span>
+          <p class="text-sm text-slate-600 mt-1.5">
+            Azaiba, Muscat, Sultanate of Oman
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-6 text-sm font-semibold text-slate-700">
+          <a href="#services" class="hover:text-lagoon-700 transition-colors">Services</a>
+          <a href="#studio-experience" class="hover:text-lagoon-700 transition-colors">Studio Experience</a>
+          <a href="#location-hours" class="hover:text-lagoon-700 transition-colors">Azaiba &amp; Hours</a>
+          <a href="#book-appointment" class="hover:text-lagoon-700 transition-colors">Book Visit</a>
+        </div>
+      </div>
+
+      <!-- Bottom-Most Line Containing ONLY Designed by OneC Infinity -->
+      <div class="pt-6 text-center text-xs font-medium text-slate-500">
+        Designed by OneC Infinity
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isHidden = mobileMenu.classList.toggle('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      document.querySelectorAll('.tilt-card').forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const rotateX = (((e.clientY - rect.top) - rect.height / 2) / (rect.height / 2)) * -5;
+          const rotateY = (((e.clientX - rect.left) - rect.width / 2) / (rect.width / 2)) * 5;
+          card.style.transform = `rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateY(-4px)`;
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = 'rotateX(0deg) rotateY(0deg) translateY(0px)';
+        });
+      });
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+      const form = document.getElementById('azaiba-booking-form');
+      const confirmation = document.getElementById('azaiba-form-confirmation');
+      const errorMsg = document.getElementById('azaiba-form-error');
+      const resetBtn = document.getElementById('azaiba-reset-btn');
+
+      if (form && confirmation) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const nameVal = document.getElementById('azaiba-name').value.trim();
+          const phoneVal = document.getElementById('azaiba-phone').value.trim();
+          const serviceVal = document.getElementById('azaiba-service').value;
+          const slotVal = document.getElementById('azaiba-slot').value;
+
+          if (!nameVal || !phoneVal) {
+            errorMsg.classList.remove('hidden');
+            return;
+          }
+          errorMsg.classList.add('hidden');
+          document.getElementById('confirmed-azaiba-name').textContent = nameVal;
+          document.getElementById('confirmed-azaiba-service').textContent = serviceVal;
+          document.getElementById('confirmed-azaiba-slot').textContent = slotVal;
+
+          form.classList.add('hidden');
+          confirmation.classList.remove('hidden');
+        });
+      }
+
+      if (resetBtn && form && confirmation) {
+        resetBtn.addEventListener('click', () => {
+          form.reset();
+          confirmation.classList.add('hidden');
+          form.classList.remove('hidden');
+        });
+      }
+    });
+  </script>
+</body>
+</html>
